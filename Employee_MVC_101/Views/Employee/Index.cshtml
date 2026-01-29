@@ -1,10 +1,21 @@
 ﻿@model Employee_MVC_101.Models.Employee
 <h2 class="text-primary  text-center ">Employee Details</h2>
-<table class="table-bordered table-active table-striped  ">
+<table class=" table table-bordered table-active table-striped  ">
     <thead>
         <tr>
-            <th>Empno</th><th>Name</th><th>Address</th><th>Salary</th>
+            <th>Empno</th>
+            <th>Name</th>
+            <th>Address</th>
+            <th>Salary</th>
         </tr>
     </thead>
+    <tbody>
+        <tr>
+            <td>@Model.Empno</td>
+            <td>@Model.Name</td>
+            <td>@Model.address</td>
+            <td>@Model.salary</td>
+        </tr>
+    </tbody>
 
 </table>

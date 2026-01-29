@@ -20,12 +20,16 @@
                     <li>@Html.ActionLink("Home", "Index", "Home", new { area = "" }, new { @class = "nav-link" })</li>
                     <li>@Html.ActionLink("About", "About", "Home", new { area = "" }, new { @class = "nav-link" })</li>
                     <li>@Html.ActionLink("Contact", "Contact", "Home", new { area = "" }, new { @class = "nav-link" })</li>
+                    <li>@Html.ActionLink("Employeelist","Index","Home",new{area =""},new{@class="nav-link"})</li>
+                
                 </ul>
             </div>
         </div>
     </nav>
     <div class="container body-content">
+        <p class="text-bg-danger">Table start</p>
         @RenderBody()
+        <p class= "text-bg-primary">Table end</p>
         <hr />
         <footer>
             <p>&copy; @DateTime.Now.Year - My ASP.NET Application</p>
